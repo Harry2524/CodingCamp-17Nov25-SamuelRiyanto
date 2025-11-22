@@ -1,0 +1,53 @@
+
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--accent:#2b6cb0;--muted:#6b7280;--bg:#f8fafc}
+body{font-family:Inter, system-ui, Arial, sans-serif;line-height:1.5;color:#0f172a;background:var(--bg)}
+.container{max-width:1100px;margin:0 auto;padding:2rem}
+
+
+
+.site-header{background:#ffffff;box-shadow:0 1px 6px rgba(2,6,23,0.06);position:sticky;top:0;z-index:10}
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem}
+.brand{font-weight:700;color:var(--accent)}
+.nav-links{list-style:none;display:flex;gap:1rem}
+.nav-links a{text-decoration:none;color:inherit;padding:0.5rem 0.75rem;border-radius:8px}
+.nav-links a:hover{background:rgba(43,108,176,0.08)}
+.menu-toggle{display:none;border:0;background:none;font-size:1.2rem}
+
+
+
+.hero{padding:1.5rem 0;background:linear-gradient(180deg, #fff, #f6fbff)}
+.hero-inner{display:flex;flex-direction:column;align-items:flex-start;gap:1rem}
+.hero-banner{width:100%;height:auto;border-radius:12px;object-fit:cover}
+.welcome{font-size:clamp(1.25rem,2vw,2rem);}
+.lead{color:var(--muted)}
+
+
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.card{background:#fff;padding:1.25rem;border-radius:10px;box-shadow:0 1px 4px rgba(2,6,23,0.04)}
+
+
+
+.contact form{display:grid;gap:0.75rem;background:#fff;padding:1rem;border-radius:8px;box-shadow:0 1px 6px rgba(2,6,23,0.04)}
+.contact label{font-weight:600}
+.contact input,.contact textarea{padding:0.6rem;border:1px solid #e6edf3;border-radius:6px}
+.contact button{padding:0.75rem;border:0;border-radius:8px;background:var(--accent);color:#fff;font-weight:600;cursor:pointer}
+.form-result{margin-top:1rem;padding:0.75rem;border-radius:8px;background:#fff}
+
+
+
+.profile-hero .profile-banner{width:100%;height:auto;object-fit:cover}
+.profile-summary{position:relative;top:-40px;background:rgba(255,255,255,0.9);padding:1rem;border-radius:8px}
+
+
+
+.site-footer{padding:1rem 0;background:#fff;margin-top:2rem}
+
+
+
+@media (max-width:800px){
+.nav-links{display:none}
+.menu-toggle{display:block}
+.cards{grid-template-columns:1fr}
+.container{padding:1rem}
+}
